@@ -1,8 +1,8 @@
 {
  "source": "National Development Council, Taiwan (data.gov.tw dataset 6099)",
  "latest": {
-  "date": "2026-09",
-  "score": 41,
+  "date": "2026-10",
+  "score": 40,
   "light": "red"
  },
  "months": [
@@ -2569,6 +2569,11 @@
   {
    "date": "2026-09",
    "score": 41,
+   "light": "red"
+  },
+  {
+   "date": "2026-10",
+   "score": 40,
    "light": "red"
   }
  ]
